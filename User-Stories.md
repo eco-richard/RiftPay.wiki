@@ -18,7 +18,7 @@
 
 ### Remove a friend
 
-## Billing
+## Transactions
 
 ### Creating an expense
 
@@ -30,7 +30,7 @@
 
 ## Transaction History
 
-### Creating a Transaction History
+### Creating a Transaction History (?)
 
 ### Reading Transaction History
 
