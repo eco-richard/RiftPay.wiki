@@ -1,1 +1,1 @@
-# this is a new
+# Welcome to the JoinStupid project wiki!
