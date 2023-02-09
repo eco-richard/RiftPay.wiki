@@ -45,7 +45,7 @@
 
 ## Balances
 ### Get all balances
-* Method: GET `/api/balances`
+* Method: GET `/api/balances/:userId`
 
 ### Update
 * Method: PUT `/api/balances/:id`
