@@ -38,7 +38,7 @@
 * Method: POST `/api/bills/:billId/comments`
 
 ### Delete a comment
-* Method: DELETE`/api//bills/:billId/comments/:id`
+* Method: DELETE `/api//bills/:billId/comments/:id`
 
 ### Update a comment
 * Method: PUT `/api//bills/:billId/comments/:id`
