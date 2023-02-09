@@ -32,16 +32,16 @@
 
 ## Comments
 ### Get all comments
-* Method: GET `/api/comments`
+* Method: GET `/api/bills/:billId/comments`
 
 ### Create a comment
-* Method: POST `/api/comments`
+* Method: POST `/api/bills/:billId/comments`
 
 ### Delete a comment
-* Method: DELETE`/api/comments`
+* Method: DELETE`/api//bills/:billId/comments/:id`
 
 ### Update a comment
-* Method: PUT `/api/comments`
+* Method: PUT /api//bills/:billId/comments/:id`
 
 ## Balances
 ### Get all balances
