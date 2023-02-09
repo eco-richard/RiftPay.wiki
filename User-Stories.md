@@ -40,6 +40,6 @@
 
 ## Balance
 
-## Reading balance
+### Reading balance
 
-## Updating balance with another user
+### Updating balance with another user
