@@ -39,34 +39,47 @@
 ### Add a friend
 * As a logged in user, I want to be able to add a friend and create a bill with any friend.
   * When I create a bill with a user, the user is automatically added to my friend list.
+  * When I am logged in, I want to be able to add users to my friends list by entering their email
 ### See friends list
 * As a logged in user, all my friends are displayed in a list on the left.
   * When I click on a friend, I want to be able to see expenses ONLY with that friend
+  * When I am on the `/dashboard`, `/friends`, `/allexpenses` pages:
+      * I am able to see my friends list and click on each individual friend
 ### Remove a friend
 * As a logged in user, I want to be able to remove people from my friends list using a button
 
 ## Bills
 
 ### Creating an expense
+* As a logged in user, I want to be able to create an expense with other users
 
 ### Reading expenses
+* As a logged in user, I want to be able to see all my expenses, both outstanding and settled
 
 ### Updating expenses
+* As a logged in user, I want to be able to update any expenses I created
 
 ### Deleting expenses
+* As a logged in user, I want to be able to delete any expenses I created
 
 ## Comments
 
 ### Creating a comment on an expense
+* As a logged in user, I want to be able to leave comments behind on expenses I am involved in
 
 ### Readings expense comments
+* As a logged in user, I want to be able to read my comments and other comments users have made on our associated bills
 
 ### Updating expense comments
+* As a logged in user, I want to be able to update any comments I made
 
 ### Deleting comments
+* As a logged in user, I want to be able to delete comments I made
 
 ## Balance
 
 ### Reading balance
+* As a logged in user, I want to be able to view my total balance and my balance with a single person
 
 ### Updating balance with another user
+* As a logged in user, I want my balance to update when I create an expense or pay someone some amount
