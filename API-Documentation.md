@@ -13,7 +13,7 @@
 ### Delete a Bill
 * Method: DELETE `/api/bills/:id`
 
-## Update a Bill
+### Update a Bill
 * Method: PUT`/api/bills/:id`
 
 ## Friendships
