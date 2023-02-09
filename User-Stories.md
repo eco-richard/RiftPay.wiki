@@ -53,34 +53,48 @@
 
 ### Creating an expense
 * As a logged in user, I want to be able to create an expense with other users
+  * I want to be able to click on a button that brings up a form to input users and an amount to split
+      * I want to be able to split equally or split by exact amounts
 
 ### Reading expenses
 * As a logged in user, I want to be able to see all my expenses, both outstanding and settled
+  * On the `/all` and `/friends/:id` pages, I want to be able to see all expenses that I am involved with and all expenses with a single friend, 
+    respectively
 
 ### Updating expenses
 * As a logged in user, I want to be able to update any expenses I created
+  * On the `/all` and `/friends/:id` pages, I want to be able to edit the amount and the notes for bills I created
 
 ### Deleting expenses
 * As a logged in user, I want to be able to delete any expenses I created
+  * On the `/all` and `/friends/:id` pages, I want to be able to delete any bills I created
 
 ## Comments
 
 ### Creating a comment on an expense
 * As a logged in user, I want to be able to leave comments behind on expenses I am involved in
+  * On the `/all` and `/friends/:id` pages, I want to be able to create comments on bills
 
 ### Readings expense comments
 * As a logged in user, I want to be able to read my comments and other comments users have made on our associated bills
+  * On the `/all` and `/friends/:id` pages, I want to be able to view comments left by me and other users on bills
 
 ### Updating expense comments
 * As a logged in user, I want to be able to update any comments I made
+  * On the `/all` and `/friends/:id` pages, I want to be able to update comments left by me
 
 ### Deleting comments
 * As a logged in user, I want to be able to delete comments I made
+  * On the `/all` and `/friends/:id` pages, I want to be able to delete comments left by me
 
 ## Balance
 
 ### Reading balance
 * As a logged in user, I want to be able to view my total balance and my balance with a single person
+  * On the `/all` page I want to be able to view my total balance (total owe vs total owed)
+  * On the `/dashboard` page, I want to be able to see what I owe, what I am owed, and my total balance
+  * On the `/friends/:id` page, I want to be able to see what I owe or am owed by a single friend
 
 ### Updating balance with another user
 * As a logged in user, I want my balance to update when I create an expense or pay someone some amount
+  * When I pay a user or a bill is created, I want my balance to be updated on the `/all`, `/dashboard`, and `/friends/:id` pages
