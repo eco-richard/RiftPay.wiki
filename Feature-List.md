@@ -19,5 +19,5 @@
 
 ## Balance
 * Users can view their balance (owe vs owed)
-* A user's balance will update when bills are created or settled
+* A user's balance will update when bills are created or when a user pays another user
 
