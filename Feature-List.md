@@ -17,5 +17,7 @@
 * Users can update comments they have made
 * Users can delete comments that they have made.
 
-## 
+## Balance
+* Users can view their balance (owe vs owed)
+* A user's balance will update when bills are created or settled
 
