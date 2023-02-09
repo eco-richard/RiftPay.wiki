@@ -47,6 +47,7 @@
       * I am able to see my friends list and click on each individual friend
 ### Remove a friend
 * As a logged in user, I want to be able to remove people from my friends list using a button
+  * When I am on the `/friends/:id` page, I am able to remove someone from my friends list if there is no outstanding balance
 
 ## Bills
 
