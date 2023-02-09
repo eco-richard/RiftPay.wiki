@@ -18,7 +18,7 @@
 
 ### Remove a friend
 
-## Transactions
+## Bills
 
 ### Creating an expense
 
@@ -27,14 +27,6 @@
 ### Updating expenses
 
 ### Deleting expenses
-
-## Transaction History
-
-### Creating a Transaction History (?)
-
-### Reading Transaction History
-
-### Updating Transaction History
 
 ## Comments
 
@@ -45,3 +37,9 @@
 ### Updating expense comments
 
 ### Deleting comments
+
+## Balance
+
+## Reading balance
+
+## Updating balance with another user
