@@ -2,23 +2,15 @@
 
 ## Bills
 ### Get all Bills
-
 * Request
-  * Method: GET
-  * URL: `/api/bills`
+  * Method: GET `/api/bills`
   * Body: none
 
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-
 ### Get details of a single bill
-
-
+  * Method: GET `/api/bills/:id`
 
 ### Create a Bill
-
+  * Method: POST `/api/bills/`
 
 ### Delete a Bill
 
