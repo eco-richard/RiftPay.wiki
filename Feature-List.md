@@ -18,6 +18,6 @@
 * Users can delete comments that they have made.
 
 ## Balance
-* Users can view their balance (owe vs owed)
-* A user's balance will update when bills are created or when a user pays another user
+* Users can view their total balance (owe vs owed) and their balance with an individual user (owe vs owed)
+* A user can update their balance with another user by any amount
 
