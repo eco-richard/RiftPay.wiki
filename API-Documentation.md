@@ -5,16 +5,16 @@
 
 * Request
   * Method: GET
-  * URL: /api/all
+  * URL: `/api/bills`
   * Body: none
 
 * Successful Response
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
-  * Body:
 
 ### Get details of a single bill
+
 
 
 ### Create a Bill
