@@ -37,10 +37,13 @@
 ## Friending
 
 ### Add a friend
-
+* As a logged in user, I want to be able to add a friend and create a bill with any friend.
+  * When I create a bill with a user, the user is automatically added to my friend list.
 ### See friends list
-
+* As a logged in user, all my friends are displayed in a list on the left.
+  * When I click on a friend, I want to be able to see expenses ONLY with that friend
 ### Remove a friend
+* As a logged in user, I want to be able to remove people from my friends list using a button
 
 ## Bills
 
