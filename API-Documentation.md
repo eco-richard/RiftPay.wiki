@@ -45,7 +45,7 @@
 
 ## Balances
 ### Get all balances
-* Method: GET `/api/balances/:userId`
+* Method: GET `/api/users/:userId/balance`
 
 ### Update balance
 * Method: PUT `/api/friendships/:friendshipId/balance`
