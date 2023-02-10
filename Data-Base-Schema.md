@@ -1,1 +1,1 @@
-![Splitwise Python Group Project (1)](https://user-images.githubusercontent.com/109432116/217954346-86398d67-2122-4d40-b5b4-bcaf258cca70.png)
+![Splitwise Python Group Project (2)](https://user-images.githubusercontent.com/109432116/217967279-c0387629-e4c2-4e80-bbae-3d1418d35659.png)
