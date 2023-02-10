@@ -1,11 +1,14 @@
 # Store
 ```JS
+## store
 store = {
+    ### session
     session: {
         user: {
             userData
         }
     },
+    ### friends
     friends: {
         allFriends: {
             [friendshipId]: {
@@ -23,6 +26,7 @@ store = {
             Bills: [billsData]
         }
     },
+    ### bills
     bills: {
         allBills: {
             [billId]: {
@@ -40,6 +44,7 @@ store = {
             Comments: [commentsData]
         }
     },
+    ### balance
     balance: {
         totalBalance: {
             Balance: {
@@ -56,6 +61,7 @@ store = {
             }
         }
     },
+    ### comments
     comments: {
         billComments: {
             [commentId]: {
