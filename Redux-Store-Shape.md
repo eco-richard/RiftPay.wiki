@@ -1,5 +1,5 @@
 # Store
-
+```JS
 store = {
     session: {
         user: {
@@ -28,3 +28,4 @@ store = {
         }
     },
 }
+```
