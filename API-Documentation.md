@@ -48,4 +48,4 @@
 * Method: GET `/api/balances/:userId`
 
 ### Update balance
-* Method: PUT `/api/balances/:id`
+* Method: PUT `/api/friendships/:friendshipId/balance`
