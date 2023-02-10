@@ -9,23 +9,59 @@ store = {
     friends: {
         allFriends: {
             [friendshipId]: {
-                [user1_Id]: {
-                    userData
-                },
-                [user2_Id]: {
-                    userData
-                },
-                balance
+                friendshipData,
+                Friend: {
+                    friendData
+                }
             }
         },
         singleFriend: {
             friendshipData,
-            bills: {
-                [billId]: {
-                    billData
+            Friend: {
+                friendData
+            },
+            Bills: [billsData]
+        }
+    },
+    bills: {
+        allBills: {
+            [billId]: {
+                billData,
+                Friend: {
+                    friendData
                 }
+            },
+        },
+        singleBill: {
+            billData,
+            Friend: {
+                friendData
+            },
+            Comments: [commentsData]
+        }
+    },
+    balance: {
+        totalBalance: {
+            Balance: {
+                balanceData
+            },
+            IsOwed: {
+                isOwedData
+            }
+        },
+        friendshipBalance: {
+            friendshipData,
+            IsOwed: {
+                isOwedData
             }
         }
     },
+    comments: {
+        billComments: {
+            [commentId]: {
+                commentData
+            }
+        }
+    }
 }
 ```
