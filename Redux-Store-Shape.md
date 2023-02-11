@@ -2,7 +2,7 @@
 
 ## store
 ```JS
-store = { 
+store = {
 ```
 
 ### session
@@ -26,50 +26,45 @@ store = {
             Friend: {
                 friendData
             },
-            Bills: [billsData]
+            Transactions: [transactionsData]
         }
     },
-### bills
-    bills: {
-        allBills: {
-            [billId]: {
-                billData,
-                Friend: {
-                    friendData
-                }
-            },
+### transactions
+    transactions: {
+        allUserTransactions: {
+            [transactionId]: {
+                transactionData,
+            }
         },
-        singleBill: {
-            billData,
-            Friend: {
-                friendData
-            },
+        singleUserTransaction: {
+            transactionData,
+            TransactionUsers: [TransactionUsersData],
             Comments: [commentsData]
         }
     },
 ### balance
     balance: {
         totalBalance: {
-            Balance: {
-                balanceData
-            },
             IsOwed: {
                 isOwedData
+            }
+            Owe: {
+                oweData
             }
         },
         friendshipBalance: {
-            friendshipData,
-            IsOwed: {
-                isOwedData
-            }
+            friendshipData
         }
     },
 ### comments
     comments: {
-        billComments: {
+        transactionComments: {
             [commentId]: {
                 commentData
             }
+        }
+        singleComment: {
+            commentData
         }
     }
 ```JS
