@@ -1,47 +1,47 @@
 # API Documentation
 
-## Bills
-### Get all Bills
-* Method: GET `/api/bills`
+## Transactions
+### Get all Transactions of current user
+* Method: GET `/api/transactions/current`
 
-### Get details of a single bill
-* Method: GET `/api/bills/:id`
+### Get details of a single Transaction
+* Method: GET `/api/transactions/:transactionId`
 
-### Create a Bill
-* Method: POST `/api/bills/`
+### Create a Transaction
+* Method: POST `/api/transactions/`
 
-### Delete a Bill
-* Method: DELETE `/api/bills/:id`
+### Update a Transaction
+* Method: PUT `/api/transactions/:transactionId`
 
-### Update a Bill
-* Method: PUT`/api/bills/:id`
+### Delete a Transaction
+* Method: DELETE `/api/transactions/:transactionId`
 
-## Friendships
+## Friends
 
-### Get all Friendships
-* Method: GET `/api/friendships`
+### Get all User Friends
+* Method: GET `/api/friends`
 
-### Get a Single Friendship
-* Method: GET `/api/friendships/:id`
+### Get a Single Friend Details
+* Method: GET `/api/friends/:friendshipsId`
 
 ### Create a Friendship
-* Method: POST `/api/friendships`
+* Method: POST `/api/friends/`
 
 ### Delete a Friendship
-* Method: DELETE `/api/friendships/:id`
+* Method: DELETE `/api/friendships/:friendshipsId`
 
 ## Comments
 ### Get all comments
-* Method: GET `/api/bills/:billId/comments`
+* Method: GET `/api/transactions/:transactionId/comments`
 
 ### Create a comment
-* Method: POST `/api/bills/:billId/comments`
+* Method: POST `/api/transactions/:transactionId/comments`
 
 ### Delete a comment
-* Method: DELETE `/api//bills/:billId/comments/:id`
+* Method: DELETE `/api/transactions/:transactionId/comments/:commentId`
 
 ### Update a comment
-* Method: PUT `/api//bills/:billId/comments/:id`
+* Method: PUT `/api/transactions/:transactionId/comments/:commentId`
 
 ## Balances
 ### Get all balances
