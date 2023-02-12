@@ -4,7 +4,7 @@
 ### Get all Transactions of current user
 * Method: GET `/api/transactions/current`
 
-*Response Body: {
+* Response Body: {
 
 }
 
