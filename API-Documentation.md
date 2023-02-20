@@ -277,7 +277,7 @@
 
 ## Balances
 
-### Get all balances
+### Get Total Balance
 * Method: GET `/api/users/:userId/balance`
 
   * Response Body:
@@ -288,7 +288,7 @@
     }
     ```
 
-### Get Friend balance
+### Get Friend Balance
 * Method: GET`/api/friendships/:friendshipId/balance`
 
   * Response Body:
@@ -299,7 +299,7 @@
     }
     ```
 
-### Update balance
+### Update Balance
 * Method: PUT `/api/friendships/:friendshipId/balance`
 
   * Response Body:
