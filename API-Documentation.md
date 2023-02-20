@@ -288,6 +288,17 @@
     }
     ```
 
+### Get Friend balance
+* Method: GET`/api/friendships/:friendshipId/balance`
+
+  * Response Body:
+
+    ```json
+    {
+
+    }
+    ```
+
 ### Update balance
 * Method: PUT `/api/friendships/:friendshipId/balance`
 
