@@ -147,7 +147,10 @@
 
     ```json
     {
-
+      "friends": [
+        {"first_name": "Demo", "last_name": "Smith", "id": "1"},
+        {"first_name": "Marnie", "last_name": "Jones", "id": "2"}
+      ]
     }
     ```
 
@@ -158,7 +161,10 @@
 
     ```json
     {
-
+        "balance": "0",
+        "first_name": "Marnie",
+        "id": "2",
+        "last_name": "Jones"
     }
     ```
 
@@ -169,7 +175,7 @@
 
     ```json
     {
-
+        {"first_name": "user.first_name.title()", "last_name": "user.last_name.title()", "id": "id"}
     }
     ```
 
