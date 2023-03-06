@@ -1,1 +1,1 @@
-# Welcome to the JoinStupid project wiki!
+# Welcome to the RiftPay project wiki!
